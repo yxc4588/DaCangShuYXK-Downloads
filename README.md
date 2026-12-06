@@ -4,8 +4,8 @@
 
 ## 下载
 
-- **国内直连（推荐）**：https://gh-proxy.com/https://github.com/yxc4588/ChengXu-Downloads/releases/download/v0.1.5/dacangshu-client-v0.1.5.zip
-- GitHub 原站：https://github.com/yxc4588/ChengXu-Downloads/releases/download/v0.1.5/dacangshu-client-v0.1.5.zip
+- **国内直连（推荐）**：https://gh-proxy.com/https://github.com/yxc4588/DaCangShuYXK-Downloads/releases/download/v0.1.5/dacangshu-client-v0.1.5.zip
+- GitHub 原站：https://github.com/yxc4588/DaCangShuYXK-Downloads/releases/download/v0.1.5/dacangshu-client-v0.1.5.zip
 - 文件大小 88,739,016 字节（84.6 MB）
 
 下一个版本把链接里的 `v0.1.5` 改成新版本号即可（每次发版会自动更新这里）。
