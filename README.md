@@ -4,8 +4,8 @@
 
 ## 下载
 
-- **国内直连（推荐）**：https://gh-proxy.com/[https://github.com/yxc4588/DaCangShuYXK-Downloads/releases/download/v0.3.3/dacangshu-client-v0.3.3.zip](https://github.com/yxc4588/DaCangShuYXK-Downloads/releases/latest)
-- GitHub 原站：https://github.com/yxc4588/DaCangShuYXK-Downloads/releases/latest
+- **国内直连（推荐）**：https://gh-proxy.com/[https://github.com/yxc4588/DaCangShuYXK-Downloads/releases/latest]
+- GitHub 原站：(https://github.com/yxc4588/DaCangShuYXK-Downloads/releases/latest)
 - 文件大小 88,739,016 字节（84.6 MB）
 
 ## 怎么用（3 步）
